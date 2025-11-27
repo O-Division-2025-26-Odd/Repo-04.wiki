@@ -1,4 +1,4 @@
-                                   <html xmlns:o="urn:schemas-microsoft-com:office:office"
+          <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -764,14 +764,14 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Sl.no
---
-1
-2
-3
-4
-5
-6
+Sl.no | Name | Roll No | USN | Email id | Phone number
+-- | -- | -- | -- | -- | --
+1 | Aditya koti | 1526 | 01fe25bec170 | 01fe25bec170@kletch.ac.in | 6360978171
+2 | Mohammad Arshad danawad | 1502 | 01fe25bec019 | 01fe25bec019@kletch.ac.in | 8088195161
+3 | Vinay rayappa parande | 1568 | 01fe25bec116 | 01fe25bec116@kletch.ac.in | 9535538739
+4 | Aditya Nagonnava | 1534 | 01fe25bec178 | 01fe25bec178@kletch.ac.in | 9113974958
+5 | Soumya G padekanur | 1545 | 01fe25bec092 | 01fe25bec092@kletech.ac.in | 9980101214
+6 | Bhoomika B Hiregoudra | 1571 | 01fe25bec505 | 01fe25bec505@kletech.ac.in | 8310814378
 
 
 
@@ -779,4 +779,4 @@ Sl.no
 </body>
 
 </html>
-    
+                      
