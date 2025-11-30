@@ -6,3 +6,16 @@
 
 
 <img width="762" height="207" alt="image" src="https://github.com/user-attachments/assets/86eedb9c-04d8-4852-9c05-0f117571b608" />
+            Identifying  constraints
+
+
+
+
+
+
+
+
+
+
+
+
