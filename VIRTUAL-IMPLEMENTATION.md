@@ -167,6 +167,49 @@ WHEEL
 
 
 <img width="1148" height="665" alt="image" src="https://github.com/user-attachments/assets/5541cd76-6426-4cdb-a64c-7c74203bdc71" />
+ESP32
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="518" height="513" alt="image" src="https://github.com/user-attachments/assets/8574d231-3146-4c01-b68d-5095d6779bda" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
